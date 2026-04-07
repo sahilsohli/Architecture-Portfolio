@@ -1,0 +1,311 @@
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+/* TAILWIND */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ================= ROOT THEME ================= */
+:root{
+  --bg:#000;
+  --surface:#0a0a0a;
+  --text:#ffffff;
+  --muted:#9ca3af;
+
+  --primary:#ffffff;
+  --accent:#3b82f6;
+
+  --border:#1f2937;
+  --soft-border:#111827;
+
+  --radius:20px;
+
+  --shadow-sm:0 4px 12px rgba(0,0,0,.5);
+  --shadow-md:0 14px 40px rgba(0,0,0,.65);
+  --shadow-lg:0 30px 80px rgba(0,0,0,.9);
+
+  --transition:.35s cubic-bezier(.4,0,.2,1);
+}
+
+/* ================= RESET ================= */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+html,body,#root{
+  background:#000;
+  color:#fff;
+  min-height:100%;
+  overflow-x:hidden;
+}
+
+body{
+  font-family:"Inter",sans-serif;
+  -webkit-font-smoothing:antialiased;
+  line-height:1.6;
+}
+
+/* ================= SCROLLBAR ================= */
+::-webkit-scrollbar{width:8px;}
+::-webkit-scrollbar-thumb{
+  background:#374151;
+  border-radius:999px;
+}
+::-webkit-scrollbar-thumb:hover{background:#4b5563;}
+
+/* ================= LAYOUT ================= */
+.container{
+  max-width:1280px;
+  margin:auto;
+  padding:0 24px;
+}
+
+.section{
+  padding:120px 0;
+}
+
+/* ================= NAVBAR ================= */
+nav{
+  backdrop-filter:blur(16px);
+  background:#000;
+  border-bottom:1px solid var(--soft-border);
+}
+
+nav a{
+  color:#fff;
+  text-decoration:none;
+  font-weight:500;
+  position:relative;
+}
+
+nav a::after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:-4px;
+  width:0;
+  height:2px;
+  background:#fff;
+  transition:.3s;
+}
+
+nav a:hover::after{width:100%;}
+
+/* ================= TYPOGRAPHY ================= */
+h1,h2,h3,h4{
+  letter-spacing:-.02em;
+  font-weight:700;
+}
+
+.section-title{
+  font-size:3.2rem;
+  font-weight:800;
+  text-align:center;
+  margin-bottom:60px;
+}
+
+.text-muted{color:var(--muted);}
+
+/* ================= BUTTONS ================= */
+.btn{
+  padding:14px 32px;
+  border-radius:999px;
+  border:none;
+  font-weight:600;
+  cursor:pointer;
+  transition:var(--transition);
+}
+
+.btn-primary{
+  background:#fff;
+  color:#000;
+  box-shadow:var(--shadow-sm);
+}
+.btn-primary:hover{
+  transform:translateY(-3px);
+  box-shadow:var(--shadow-lg);
+}
+
+.btn-outline{
+  border:1.5px solid #fff;
+  background:transparent;
+  color:#fff;
+}
+.btn-outline:hover{
+  background:#fff;
+  color:#000;
+}
+
+.btn-danger{
+  background:#ef4444;
+  color:#fff;
+}
+.btn-danger:hover{
+  background:#dc2626;
+  transform:translateY(-2px);
+}
+
+/* ================= CARDS ================= */
+.card{
+  background:var(--surface);
+  border-radius:var(--radius);
+  overflow:hidden;
+  border:1px solid var(--soft-border);
+  box-shadow:var(--shadow-sm);
+  transition:var(--transition);
+}
+
+.card:hover{
+  transform:translateY(-8px);
+  box-shadow:var(--shadow-lg);
+}
+
+.card img{
+  width:100%;
+  height:240px;
+  object-fit:cover;
+}
+
+.card-body{padding:26px;}
+
+/* ================= GLASS ================= */
+.glass{
+  background:rgba(255,255,255,.05);
+  backdrop-filter:blur(20px);
+  border-radius:var(--radius);
+  border:1px solid rgba(255,255,255,.08);
+}
+
+/* ================= FORMS ================= */
+input,textarea,select{
+  width:100%;
+  padding:16px;
+  border-radius:14px;
+  border:1px solid var(--border);
+  font-size:15px;
+  outline:none;
+  background:#000;
+  color:#fff;
+  transition:var(--transition);
+}
+
+input:focus,
+textarea:focus,
+select:focus{
+  border-color:#fff;
+  box-shadow:0 0 0 3px rgba(255,255,255,.08);
+}
+
+/* ================= DASHBOARD ================= */
+.dashboard{
+  background:var(--surface);
+  border-radius:28px;
+  padding:50px;
+  box-shadow:var(--shadow-md);
+}
+
+/* ================= IMAGE PREVIEW ================= */
+.preview-box{position:relative;}
+
+.preview-box img{
+  height:110px;
+  width:110px;
+  object-fit:cover;
+  border-radius:14px;
+  box-shadow:var(--shadow-sm);
+}
+
+.preview-remove{
+  position:absolute;
+  top:-8px;
+  right:-8px;
+  background:#ef4444;
+  color:#fff;
+  border-radius:50%;
+  width:28px;
+  height:28px;
+  border:none;
+  cursor:pointer;
+  font-size:14px;
+}
+
+/* ================= UPLOAD ================= */
+.upload-box{
+  border:2px dashed #374151;
+  padding:60px;
+  text-align:center;
+  border-radius:24px;
+  transition:var(--transition);
+}
+.upload-box:hover{
+  border-color:#fff;
+  background:#050505;
+}
+
+/* ================= FILTER BUTTON ================= */
+.filter-btn{
+  padding:10px 24px;
+  border-radius:999px;
+  border:1px solid var(--border);
+  background:#000;
+  color:#fff;
+  cursor:pointer;
+}
+
+.filter-btn.active{
+  background:#fff;
+  color:#000;
+  border-color:#fff;
+}
+
+/* ================= MODAL ================= */
+.modal-bg{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.8);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  z-index:999;
+}
+
+.modal-content{
+  width:92%;
+  max-width:900px;
+  animation:modal .35s ease;
+}
+
+@keyframes modal{
+  from{opacity:0;transform:scale(.9);}
+  to{opacity:1;transform:scale(1);}
+}
+
+/* ================= ANIMATION ================= */
+.fade-in{animation:fade .9s ease forwards;}
+
+@keyframes fade{
+  from{opacity:0;transform:translateY(25px);}
+  to{opacity:1;transform:translateY(0);}
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:768px){
+  .section-title{font-size:2.3rem;}
+  .card img{height:200px;}
+  .section{padding:90px 0;}
+}
+html,body,#root{
+  background:#000;
+  overflow-x:hidden;
+}
+@keyframes gradient {
+  0% { background-position: 0% }
+  100% { background-position: 200% }
+}

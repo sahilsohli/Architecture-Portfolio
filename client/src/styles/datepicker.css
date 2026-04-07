@@ -1,0 +1,151 @@
+/* =========================
+   INPUT FIELD
+========================= */
+.premium-input{
+  width:100%;
+  background:rgba(0,0,0,0.45);
+  border:1px solid rgba(255,255,255,0.1);
+  padding:16px;
+  border-radius:16px;
+  color:white;
+  outline:none;
+  transition:.3s;
+  text-align:left;
+}
+
+.premium-input:focus{
+  border-color:#7c3aed;
+  box-shadow:0 0 0 3px rgba(124,58,237,0.25);
+}
+
+
+/* =========================
+   POPUP CONTAINER
+========================= */
+.premium-popper{
+  z-index:9999;
+  filter:drop-shadow(0 20px 40px rgba(82,39,255,0.25));
+}
+
+
+/* =========================
+   CALENDAR BOX
+========================= */
+.premium-calendar{
+  background:rgba(15,15,20,0.95)!important;
+  backdrop-filter:blur(20px);
+  border-radius:20px!important;
+  border:1px solid rgba(255,255,255,0.08)!important;
+  padding:12px;
+  color:white;
+  animation:fadeIn .25s ease;
+}
+
+@keyframes fadeIn{
+  from{opacity:0;transform:translateY(10px) scale(.98)}
+  to{opacity:1;transform:translateY(0) scale(1)}
+}
+
+
+/* =========================
+   HEADER
+========================= */
+.react-datepicker__header{
+  background:transparent!important;
+  border-bottom:1px solid rgba(255,255,255,0.08);
+}
+
+.react-datepicker__current-month{
+  color:white!important;
+  font-weight:600;
+  letter-spacing:.5px;
+}
+
+.react-datepicker__day-name{
+  color:rgba(255,255,255,0.6)!important;
+  font-weight:500;
+}
+
+
+/* =========================
+   DAYS
+========================= */
+.react-datepicker__day{
+  color:rgba(255,255,255,0.85)!important;
+  border-radius:12px;
+  transition:.2s;
+}
+
+.react-datepicker__day:hover{
+  background:rgba(124,58,237,0.25)!important;
+}
+
+.react-datepicker__day--selected{
+  background:linear-gradient(135deg,#7c3aed,#4f46e5)!important;
+  color:white!important;
+  box-shadow:0 0 15px rgba(124,58,237,.7);
+}
+
+.react-datepicker__day--today{
+  border:1px solid #7c3aed!important;
+}
+
+.react-datepicker__day--outside-month{
+  color:rgba(255,255,255,0.25)!important;
+}
+
+.react-datepicker__day--disabled{
+  color:rgba(255,255,255,0.15)!important;
+  cursor:not-allowed;
+}
+
+
+/* =========================
+   NAVIGATION ARROWS
+========================= */
+.react-datepicker__navigation-icon::before{
+  border-color:#a78bfa!important;
+}
+
+
+/* =========================
+   TIME PANEL
+========================= */
+.react-datepicker__time-container{
+  background:transparent!important;
+  border-left:1px solid rgba(255,255,255,0.08);
+}
+
+.react-datepicker__time-box{
+  background:rgba(15,15,20,0.95)!important;
+}
+
+.react-datepicker__time-list-item{
+  color:white!important;
+  border-radius:10px;
+  margin:2px 8px;
+  transition:.2s;
+}
+
+.react-datepicker__time-list-item:hover{
+  background:rgba(124,58,237,0.25)!important;
+}
+
+.react-datepicker__time-list-item--selected{
+  background:linear-gradient(135deg,#7c3aed,#4f46e5)!important;
+  font-weight:600;
+  box-shadow:0 0 12px rgba(124,58,237,0.6);
+}
+
+
+/* =========================
+   SCROLLBAR
+========================= */
+.react-datepicker__time-list::-webkit-scrollbar{
+  width:6px;
+}
+
+.react-datepicker__time-list::-webkit-scrollbar-thumb{
+  background:#7c3aed;
+  border-radius:10px;
+}
